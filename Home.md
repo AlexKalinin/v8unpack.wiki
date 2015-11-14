@@ -2,6 +2,7 @@ Welcome to the v8unpack wiki!
 
 # Загрузки
 * [V8Unpack v 2.0](builds/V8Unpack20.zip)
+* Билды делаются тут https://build.batanov.me/job/v8unpack-win/
 
 # TODO
 * TODO: Перенести отсюда документацию https://www.assembla.com/spaces/V8Unpack/wiki/
